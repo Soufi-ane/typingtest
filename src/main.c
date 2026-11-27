@@ -185,7 +185,7 @@ float* readScores(FILE** resultFile,const char* name,int* num_scores){
 }
 void UpdateDrawFrame();
 const char *home;
-char *filePath;
+char filePath[128];
 FILE* resultFile;
 float highest_score = 0.0f;
 float * scores;
